@@ -11,11 +11,14 @@
 <p align="left">I'm Fazil Altaf, </p>
 <p align="left">
   <a href="https://github.com/zilnatsu">
-    <img style="margin: 10px;"src="https://skillicons.dev/icons?i=js,html,css,cpp,py,php,java,ae,pr,ps,blender,vscode,idea,androidstudio,unity"/> 
+    <img style="margin: 10px;"src="https://skillicons.dev/icons?i=js,ts,html,css,cpp,py,php,mysql,java,kotlin,ae,pr,ps,blender,vscode,idea,androidstudio,unity"/> 
   </a>
 </p>
-![Current active](https://img.shields.io/badge/Currently_active_in-Android_app_dev-blue)
-![Current active](https://img.shields.io/badge/Currently_active_in-Android_app_dev-blue)
+
+![Coding](https://img.shields.io/badge/Coding-Android_app-63FF7F?logo=androidstudio)
+![Playing](https://img.shields.io/badge/Playing-nothing_rn.-blue?logo=steam)
+![Listening](https://img.shields.io/badge/Listening_to-nothing_rn.-1DB954?logo=spotify)
+![Watching](https://img.shields.io/badge/Watching-nothing_rn.-E50914?logo=netflix)
 
 <h2 align="center">About Me</h2>
 
@@ -30,7 +33,7 @@ let fazilAltaf = [
         "interest": [
             "Anime (My Hero Academia, Attack on Titan, etc.)",
             "Gaming (Zenless Zone Zero, Resident Evil 4, etc.)",
-            "Editor berkelas (After Effects, Alight Motion, and Premiere Pro)",
+            "Editor Berkelas (After Effects, Alight Motion, and Premiere Pro)",
             "Programming (JavaScript, C++, etc.)"
         ],
         "skills": [
