@@ -11,7 +11,7 @@
 
 <img align="left" src="ryoyamada.jpeg" width="130px"/>
 
-```cpp
+```
 Hi, I am Fazil Altaf
 Currently active in: A private Android app development.
 ---------------------------------------------------------------------
@@ -22,6 +22,30 @@ Favorite Anime: 僕のヒーローアカデミア (My Hero Academia)
 Favorite Game: Resident Evil 4 (2023)
 Location: Indonesia, Riau
 Hobbies: Watching Anime, Playing Game, Programming, and Editing Video
+```
+
+```javascript
+let fazilAltaf = [
+    {
+        "name": "zilnatsu",
+        "interest": [
+            "Anime (My Hero Academia, Attack on Titan, etc.)",
+            "Gaming (Zenless Zone Zero, Resident Evil 4, etc.)",
+            "Editor berkelas (After Effects, Alight Motion, and Premiere Pro)",
+            "Programming (JavaScript, C++, etc.)"
+        ],
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "PHP",
+            "C++",
+            "Python",
+            "Editing"
+        ]
+    }
+];
+console.log(fazilAltaf)
 ```
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="25" width="100%">
