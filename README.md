@@ -8,7 +8,7 @@
 </div>
 
 <h1 align="left">Hey there! 👋</h1>
-<p align="left">I'm Fazil Altaf, </p>
+<p align="left">I'm Fazil Altaf as a student, I am currently developing my skills as a Software Engineer while continuously improving my development experience with some random projects. I also have experience in:</p>
 <p align="left">
   <a href="https://github.com/zilnatsu">
     <img style="margin: 10px;"src="https://skillicons.dev/icons?i=js,ts,html,css,cpp,py,php,mysql,java,kotlin,ae,pr,ps,blender,vscode,idea,androidstudio,unity"/> 
@@ -37,10 +37,7 @@ let fazilAltaf = [
             "Programming (JavaScript, C++, etc.)"
         ],
         "skills": [
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "PHP",
+            "Web Development (HTML, CSS, JavaScript, PHP)",
             "C++",
             "Python",
             "Editing"
@@ -50,9 +47,7 @@ let fazilAltaf = [
 console.log(fazilAltaf)
 ```
 
-<img src="https://i.imgur.com/dBaSKWF.gif" height="25" width="100%">
-
-<img src="https://i.imgur.com/dBaSKWF.gif" height="25" width="100%">
+<img src="https://i.imgur.com/dBaSKWF.gif" height="50" width="100%">
 
 <div align="center">
   <p>
