@@ -48,8 +48,6 @@ let fazilAltaf = [
 console.log(fazilAltaf)
 ```
 
-<img src="https://i.imgur.com/dBaSKWF.gif" height="50" width="100%">
-
 <p align="left">I am interested in trying and learning this for the future:</p>
 <p align="left">
   <a href="https://github.com/zilnatsu">
