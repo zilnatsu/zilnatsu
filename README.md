@@ -48,8 +48,8 @@ let fazilAltaf = [
 console.log(fazilAltaf)
 ```
 
-<p align="left">I am interested in trying and learning this for the future:</p>
-<p align="left">
+<p align="center">I am interested in trying and learning this for the future:</p>
+<p align="center">
   <a href="https://github.com/zilnatsu">
     <img style="margin: 10px;"src="https://skillicons.dev/icons?i=rust,cs,unreal"/> 
   </a>
