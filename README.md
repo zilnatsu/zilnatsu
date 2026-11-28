@@ -7,24 +7,23 @@
   </p>
 </div>
 
+<h1 align="left">Hey there! 👋</h1>
+<p align="left">I'm Fazil Altaf, </p>
+<p align="left">
+  <a href="https://github.com/zilnatsu">
+    <img style="margin: 10px;"src="https://skillicons.dev/icons?i=js,html,css,cpp,py,php,java,ae,pr,ps,blender,vscode,idea,androidstudio,unity"/> 
+  </a>
+</p>
+![Current active](https://img.shields.io/badge/Currently_active_in-Android_app_dev-blue)
+![Current active](https://img.shields.io/badge/Currently_active_in-Android_app_dev-blue)
+
 <h2 align="center">About Me</h2>
 
 <img align="left" src="ryoyamada.jpeg" width="130px"/>
 
-```
-Hi, I am Fazil Altaf
-Currently active in: A private Android app development.
----------------------------------------------------------------------
-Username: zilnatsu.
-Who Am I: Student / Beginner Coder
-
-Favorite Anime: 僕のヒーローアカデミア (My Hero Academia)
-Favorite Game: Resident Evil 4 (2023)
-Location: Indonesia, Riau
-Hobbies: Watching Anime, Playing Game, Programming, and Editing Video
-```
-
 ```javascript
+// readme.js
+
 let fazilAltaf = [
     {
         "name": "zilnatsu",
@@ -49,13 +48,6 @@ console.log(fazilAltaf)
 ```
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="25" width="100%">
-
-<p align = "center">Programming language that I'm interested in:</p>
-<p align = "center">
-  <a href="https://github.com/zilnatsu">
-    <img style="margin: 10px;"src="https://skillicons.dev/icons?i=js,rust,cpp,cs,java,py&perline=7"/> 
-  </a>
-</p>
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="25" width="100%">
 
