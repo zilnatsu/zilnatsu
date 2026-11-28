@@ -30,7 +30,7 @@
 let fazilAltaf = [
     {
         "name": "zilnatsu",
-        "interest": [
+        "interests": [
             "Anime (My Hero Academia, Attack on Titan, etc.)",
             "Gaming (Zenless Zone Zero, Resident Evil 4, etc.)",
             "Editor Berkelas (After Effects, Alight Motion, etc.)",
