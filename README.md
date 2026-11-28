@@ -15,7 +15,7 @@
   </a>
 </p>
 
-![Coding](https://img.shields.io/badge/Coding-Android_app-63FF7F?logo=androidstudio)
+![Coding](https://img.shields.io/badge/Coding-Android_app_rn.-63FF7F?logo=androidstudio)
 ![Playing](https://img.shields.io/badge/Playing-nothing_rn.-blue?logo=steam)
 ![Listening](https://img.shields.io/badge/Listening_to-nothing_rn.-1DB954?logo=spotify)
 ![Watching](https://img.shields.io/badge/Watching-nothing_rn.-E50914?logo=netflix)
