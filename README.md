@@ -7,8 +7,8 @@
   </p>
 </div>
 
-<h1 align="left">Hey there! 👋</h1>
-<p align="left">I'm Fazil Altaf as a student, I am currently developing my skills as a Software Engineer while continuously improving my development experience with some random projects. I also have experience in:</p>
+<h1 align="left">👋 Hey there!</h1>
+<p align="left">I'm Fazil Altaf as a student, I am currently developing my skills as a Software Engineer while continuously improving my development experience with some random projects. I also have tried or have experience in:</p>
 <p align="left">
   <a href="https://github.com/zilnatsu">
     <img style="margin: 10px;"src="https://skillicons.dev/icons?i=js,ts,html,css,cpp,py,php,mysql,java,kotlin,ae,pr,ps,blender,vscode,idea,androidstudio,unity"/> 
@@ -20,7 +20,7 @@
 ![Listening](https://img.shields.io/badge/Listening_to-nothing_rn.-1DB954?logo=spotify)
 ![Watching](https://img.shields.io/badge/Watching-nothing_rn.-E50914?logo=netflix)
 
-<h2 align="center">About Me</h2>
+<h2 align="left">🔍 About Me</h2>
 
 <img align="left" src="ryoyamada.jpeg" width="130px"/>
 
@@ -33,19 +33,29 @@ let fazilAltaf = [
         "interest": [
             "Anime (My Hero Academia, Attack on Titan, etc.)",
             "Gaming (Zenless Zone Zero, Resident Evil 4, etc.)",
-            "Editor Berkelas (After Effects, Alight Motion, and Premiere Pro)",
+            "Editor Berkelas (After Effects, Alight Motion, etc.)",
             "Programming (JavaScript, C++, etc.)"
         ],
         "skills": [
             "Web Development (HTML, CSS, JavaScript, PHP)",
+            "MC-Bedrock Add-On Creator (JavaScript, TypeScript)",
             "C++",
-            "Python",
-            "Editing"
+            "Python"
         ]
     }
 ];
+
 console.log(fazilAltaf)
 ```
+
+<img src="https://i.imgur.com/dBaSKWF.gif" height="50" width="100%">
+
+<p align="left">I am interested in trying and learning this for the future:</p>
+<p align="left">
+  <a href="https://github.com/zilnatsu">
+    <img style="margin: 10px;"src="https://skillicons.dev/icons?i=rust,cs,unreal"/> 
+  </a>
+</p>
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="50" width="100%">
 
