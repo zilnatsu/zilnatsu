@@ -53,7 +53,7 @@ console.log(fazilAltaf)
 <p align = "center">Programming language that I'm interested in:</p>
 <p align = "center">
   <a href="https://github.com/zilnatsu">
-    <img style="margin: 10px;"src="https://skillicons.dev/icons?i=js,ts,rust,cpp,cs,java,py&perline=7"/> 
+    <img style="margin: 10px;"src="https://skillicons.dev/icons?i=js,rust,cpp,cs,java,py&perline=7"/> 
   </a>
 </p>
 
