@@ -39,7 +39,7 @@ let fazilAltaf = [
         "skills": [
             "Web Development (HTML, CSS, JavaScript, PHP)",
             "MC-Bedrock Add-On Creator (JavaScript, TypeScript)",
-            "Vibe Coding (just kidding:p)
+            "Vibe Coding (just kidding:p)"
         ]
     }
 ];
