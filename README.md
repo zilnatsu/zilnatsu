@@ -50,7 +50,7 @@ console.log(fazilAltaf)
 <p align="center">I am interested in trying and learning this for the future:</p>
 <p align="center">
   <a href="https://github.com/zilnatsu">
-    <img style="margin: 10px;"src="https://skillicons.dev/icons?i=rust,react,cs,unreal"/> 
+    <img style="margin: 10px;"src="https://skillicons.dev/icons?i=rust,react,go,cs,unreal"/> 
   </a>
 </p>
 
